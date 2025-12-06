@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Behn Amour – Accueil</title>
+<style>
+/* ===== Global ===== */
+body {
+  margin:0;
+  background:#111;
+  color:#fff;
+  font-family:'Segoe UI', Tahoma, sans-serif;
+  line-height:1.6;
+}
+a { color:#2F55CC; text-decoration:none; font-weight:bold; }
+a:hover { color:#ffffff; }
+
+/* ===== Header ===== */
+header {
+  background:#222;
+  padding:20px;
+  position:sticky;
+  top:0;
+  text-align:center;
+}
+nav a { margin:0 15px; font-size:20px; }
+
+/* ===== Main ===== */
+main {
+  max-width:1200px;
+  margin:0 auto;
+  padding:60px 20px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:50px;
+}
+
+/* ===== Première phrase en rouge ===== */
+.intro {
+  color:#ffffff+- ;
+  font-size:28px;
+  font-weight:bold;
+  text-align:center;
+}
+
+/* ===== Bloc photo + présentation ===== */
+.hero-box {
+  display:flex;
+  flex-direction:row;
+  gap:30px;
+  align-items:center;
+  width:100%;
+  max-width:100%;
+}
+.hero-box img {
+  width:300px;        /* taille fixe pour carré */
+  height:300px;       /* carré */
+  object-fit:cover;   /* garder proportions et recadrer si nécessaire */
+  border-radius:10px;
+}
+.hero-info {
+  flex:1;
+  color:#fff;
+}
+.hero-info h2 {
+  margin-top:0;
+  font-size:28px;
+  color:#FF0000;
+}
+.hero-info p { margin:10px 0; font-size:18px; }
+
+/* ===== Titres en bandes blanches ===== */
+.title-box {
+  display:block;
+  width:100%;
+  background:#fff;
+  color:#111;
+  font-size:26px;
+  font-weight:bold;
+  padding:15px 20px;
+  border-radius:10px;
+  text-align:center;
+  margin-bottom:20px;
+}
+
+/* ===== Section texte supplémentaire ===== */
+.section-text {
+  max-width:900px;
+  text-align:center;
+  font-size:18px;
+}
+
+/* ===== Fun images ===== */
+.fun-images {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  width: 100%;
+  gap: 15px;
+  padding: 20px 0;
+}
+
+.image-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 calc(100% / 6 - 10px);
+}
+
+.image-box img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Définir hauteur variable */
+.image-box.tall img { height: 200px; }
+.image-box.short img { height: 120px; }
+
+.caption {
+  margin-top: 5px;
+  color: #fff;
+  text-align: center;
+  font-size: 14px;
+}
+
+
+/* ===== Footer ===== */
+footer {
+  padding:30px 20px;
+  background:#222;
+  border-top:1px solid #444;
+  font-size:16px;
+  color:#aaa;
+  text-align:center;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:768px) {
+  .hero-box { flex-direction:column; text-align:center; }
+  .hero-info { text-align:center; }
+  .hero-box img { width:80%; height:auto; max-width:300px; }
+  .section-text { font-size:16px; }
+  .fun-images img { width:150px; height:150px; }
+}
+/* Bande blanche du titre */
+.title-band {
+  width: 100%;
+  background: #fff;
+  color: #111;
+  padding: 12px 0;
+  font-size: 24px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin: 40px 0 35px 0;
+  text-align: center;
+}
+
+/* Timeline horizontale */
+.timeline-horizontal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 20px;
+  padding: 20px 10px;
+  border-top: 4px solid #2F55CC;
+  position: relative;
+}
+
+/* Chaque bloc */
+.school-block {
+  text-align: center;
+  flex: 1;
+  min-width: 120px;
+  position: relative;
+}
+
+/* Point jaune */
+.school-block .dot {
+  width: 16px;
+  height: 16px;
+  background: #2F55CC;
+  border-radius: 50%;
+  margin: 8px auto;
+}
+
+/* Année */
+.school-block .year {
+  color: #2F55CC;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Description */
+.school-block .desc {
+  font-size: 15px;
+  color: #fff;
+  margin-top: 8px;
+}
+
+.cv-button {
+  display:inline-block;
+  padding:12px 25px;
+  background:#2956A3;       /* ton Deep Cornflower */
+  color:#fff;
+  font-weight:bold;
+  border-radius:10px;
+  text-decoration:none;
+}
+.cv-button:hover {
+  background:#1d3d74;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="projects.html">Projets</a>
+    <a href="skills.html">Compétences</a>
+    <a href="experience.html">Expériences</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<p class="intro">Hello tout le monde ! Bienvenue dans mon univers...</p>
+    <br>
+    <br>
+<!-- Bloc photo + présentation dans un cadran -->
+<div class="hero-box">
+  <img src="behn_pic.jpg" alt="Photo de Behn Amour">
+  <div class="hero-info">
+    <h2><u>QUI SUIS-JE ?</u></h2>
+    <p><strong><u>Noms & Prénoms</u></strong> :  GAMBIKI-BEHN Amour Trésor</p>
+    <p><strong><u>Etudes</u></strong> :  Lycée scientifique</p>
+    <p><strong><u>Localisation</u></strong> :  Congo, Brazzaville</p>
+    <br>
+    <p>
+      Je suis Behn Amour, jeune lycéen du Congo Brazzaville, à Notre Dame du Rosaire. Je suis passionné par le développement web, car c'est pour moi une façon de donner vie aux idées.
+    </p>
+    <p>
+      Ici, tu vas découvrir mon parcours, mes passions, ce que je sais faire et mes projets !
+    </p>
+
+    <br>
+    <br>
+
+    <a href="cvbehn.pdf" download class="cv-button">Télécharger mon CV</a>
+
+  </div>
+</div>
+
+    <br>
+    <br>
+    <br>
+
+<h2 class="title-band">MON PARCOURS SCOLAIRE</h2>
+
+<div class="timeline-horizontal">
+
+  <div class="school-block">
+    <div class="year">2025 - 2026</div>
+    <div class="dot"></div>
+    <div class="desc">Licence 1 Mathématiques / Marien Ngouabi</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2024 - 2025</div>
+    <div class="dot"></div>
+    <div class="desc">Terminale scientifique / Notre Dame du Rosaire</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2023 - 2024</div>
+    <div class="dot"></div>
+    <div class="desc">1ère scientifique / Notre Dame du Rosaire</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2022 - 2023</div>
+    <div class="dot"></div>
+    <div class="desc">2nd scientifique / Notre Dame du Rosaire</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2021 - 2022</div>
+    <div class="dot"></div>
+    <div class="desc">4e – 3e / Germain Matsimouna (ex Le Rosier)</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2020 - 2021</div>
+    <div class="dot"></div>
+    <div class="desc">5e / Germain Matsimouna (ex Le Rosier)</div>
+  </div>
+
+  <div class="school-block">
+    <div class="year">2019 - 2020</div>
+    <div class="dot"></div>
+    <div class="desc">6e / Germain Matsimouna (ex Le Rosier)</div>
+  </div>
+
+</div>
+
+    <br>
+    <br>
+    <br>
+
+<h2 class="title-box">MON UNIVERS</h2>
+<p class="section-text">
+  
+<div class="fun-images">
+  <div class="image-box tall">
+    <img src="ex1.avif" alt="Exemple 1">
+    <p class="caption">Informatique</p>
+  </div>
+  <div class="image-box short">
+    <img src="ex2.jpg" alt="Exemple 2">
+    <p class="caption">Musique</p>
+  </div>
+  <div class="image-box tall">
+    <img src="ex3.avif" alt="Exemple 3">
+    <p class="caption">Danse</p>
+  </div>
+  <div class="image-box short">
+    <img src="ex4.jpg" alt="Exemple 4">
+    <p class="caption">Jeux vidéos</p>
+  </div>
+  <div class="image-box tall">
+    <img src="ex5.avif" alt="Exemple 5">
+    <p class="caption">Cinéma</p>
+  </div>
+  <div class="image-box short">
+    <img src="ex6.webp" alt="Exemple 6">
+    <p class="caption">Famille & Amis</p>
+  </div>
+</div>
+
+
+</main>
+
+<footer>
+  © 2025 Behn Amour - Portfolio
+</footer>
+
+</body>
+</html>
